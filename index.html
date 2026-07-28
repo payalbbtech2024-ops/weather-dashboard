@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <meta name="description" content="Professional Real-Time Weather Dashboard using HTML, CSS and JavaScript">
+
+    <meta name="author" content="Your Name">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Animation -->
+    <div class="background"></div>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <h1 class="title">
+                Weather Dashboard
+            </h1>
+
+            <p class="subtitle">
+                Real-Time Weather Information
+            </p>
+
+        </header>
+
+        <!-- Date & Time -->
+        <section class="datetime">
+
+            <h3 id="currentDate"></h3>
+
+            <p id="currentTime"></p>
+
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+
+            <div class="search-wrapper">
+
+    <span class="search-icon">🔍</span>
+
+    <input
+        type="text"
+        id="cityInput"
+        placeholder="Search any city..."
+        autocomplete="off">
+
+    <button id="searchBtn">
+
+        <span>Search</span>
+
+    </button>
+
+
+
+            </div>
+
+        </section>
+
+        <!-- Loading -->
+        <div id="loader" class="loader hidden">
+
+    <div class="spinner"></div>
+
+    <p>Fetching latest weather...</p>
+
+</div>
+
+        <!-- Error Message -->
+        <div id="errorMessage" class="error hidden"></div>
+                <!-- Weather Card -->
+
+        <section id="weatherCard" class="weather-card hidden">
+
+            <!-- Top Section -->
+
+            <div class="weather-top">
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon">
+
+                <div>
+
+                    <h2 id="cityName">
+                        City
+                    </h2>
+
+                    <p id="countryName">
+                        Country
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Temperature -->
+
+            <div class="temperature-section">
+
+                <h1 id="temperature">
+                    --°
+                </h1>
+
+                <p id="weatherDescription">
+                    Weather Description
+                </p>
+
+            </div>
+
+            <!-- Weather Details -->
+
+            <div class="weather-grid">
+
+                <div class="card">
+                    <h4>Feels Like</h4>
+                    <p id="feelsLike">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Humidity</h4>
+                    <p id="humidity">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Wind Speed</h4>
+                    <p id="windSpeed">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Pressure</h4>
+                    <p id="pressure">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Visibility</h4>
+                    <p id="visibility">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Sunrise</h4>
+                    <p id="sunrise">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Sunset</h4>
+                    <p id="sunset">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Coordinates</h4>
+                    <p id="coordinates">--</p>
+                </div>
+
+            </div>
+
+            <!-- Last Updated -->
+
+            <div class="last-update">
+
+                <p id="lastUpdated">
+                    Last Updated : --
+                </p>
+
+            </div>
+
+        </section>
+                <!-- Footer -->
+
+        <footer class="footer">
+
+            <p>
+                Developed by Payal Bhagat
+            </p>
+
+            <p class="footer-text">
+                Powered by HTML5 • CSS3 • JavaScript ES6 • OpenWeather API
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
